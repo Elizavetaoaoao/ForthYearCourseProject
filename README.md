@@ -1,5 +1,5 @@
 # Курсовой проект
-This project is a 4-year course of study on **"Software development technology"**.
+This is a project within a 4-year course of study on **"Software development technology"**.
 
 The project is an application for working with a local library database on **Microsoft SQL Server**, written on the platform **WPF .NET Framework 4.8** using **XAML language**.
 
