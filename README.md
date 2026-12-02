@@ -1,7 +1,12 @@
 # Курсовой проект
 This is a project within a 4-year course of study on **"Software development technology"**.
 
-The project is an application for working with a local library database on **Microsoft SQL Server**, written on the platform **WPF .NET Framework 4.8** using **XAML language**.
+The project consists applications for working with a local library database on **Microsoft SQL Server**, written on the platform **WPF .NET Framework 4.8** using **XAML language**. **The main application "WpfAppTRPO"** has the following functionality:
+* log in the system as Reader/Employee/Director;
+* issuing books to readers;
+* returning books to the library;
+* registering new readers in the system;
+
 
 Also present in the project is a **Unit Test** file that validates 3 methods of working with data in the database, such as: 
 *  "Record attribute lookup",
